@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "company",
+      "name": "Acme Corporation",
+      "email": "company@demo.com",
+      "password": "12345",
+      "avatar": "https://i.pravatar.cc/120?img=5"
+    },
+    {
+      "id": 2,
+      "role": "freelancer",
+      "name": "John Creative",
+      "email": "freelancer@demo.com",
+      "password": "12345",
+      "avatar": "https://i.pravatar.cc/120?img=11",
+      "portfolio": ["UI Design", "React Development", "Branding"],
+      "bio": "Product designer & React developer. 5+ years experience."
+    },
+    {
+      "id": 3,
+      "role": "freelancer",
+      "name": "Amira Rahman",
+      "email": "bunny@d.com",
+      "password": "123",
+      "avatar": "https://i.pravatar.cc/120?img=12",
+      "portfolio": ["Figma", "UX Research", "Prototyping"],
+      "bio": "UX designer focused on user-first experiences."
+    }
+  ]
+}

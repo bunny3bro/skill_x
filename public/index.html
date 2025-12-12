@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/x.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Web site created using create-react-app" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Skill X</title>
+
+    <!-- ===================== CURSOR FOLLOWER CSS ===================== -->
+    <style>
+      .cursor-dot, .cursor-outline {
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 9999;
+      }
+
+      .cursor-dot {
+        width: 8px;
+        height: 8px;
+        background: #00eaff;
+      }
+
+      .cursor-outline {
+        width: 35px;
+        height: 35px;
+        border: 2px solid #00eaff;
+        mix-blend-mode: difference;
+        transition: all 0.08s ease-out;
+      }
+    </style>
+    <!-- =============================================================== -->
+
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <div id="root"></div>
+
+    <!-- Cursor Elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- ===================== CURSOR FOLLOWER SCRIPT ===================== -->
+    <script>
+      const dot = document.querySelector('.cursor-dot');
+      const outline = document.querySelector('.cursor-outline');
+
+      window.addEventListener('mousemove', (e) => {
+        const x = e.clientX;
+        const y = e.clientY;
+
+        dot.style.left = `${x}px`;
+        dot.style.top = `${y}px`;
+
+        outline.animate(
+          { left: `${x}px`, top: `${y}px` },
+          { duration: 300, fill: "forwards" }
+        );
+      });
+    </script>
+    <!-- ================================================================== -->
+
+  </body>
+</html>
